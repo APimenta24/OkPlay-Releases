@@ -2,9 +2,9 @@
   "schema_version": 1,
   "channel": "stable",
   "published": true,
-  "version_code": 5,
-  "version_name": "0.5.0",
-  "download_url": "https://github.com/APimenta24/OkPlay-Releases/releases/download/v0.5.0/OkPlay-0.5.0.apk",
-  "sha256": "d7e9a1094b0a53ae18bce04df9b2a4f5eafb644cbc0a0fc82983d288533e7e81",
+  "version_code": 6,
+  "version_name": "0.5.1",
+  "download_url": "https://github.com/APimenta24/OkPlay-Releases/releases/download/v0.5.1/OkPlay-0.5.1.apk",
+  "sha256": "d2c3c3071182148f66dd7ddb2f166eb93208a39cc8da580af24ca0a7ef916070",
   "notes": "Nova versão OkPlay disponível."
 }
