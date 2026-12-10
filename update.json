@@ -2,9 +2,10 @@
   "schema_version": 1,
   "channel": "stable",
   "published": true,
-  "version_code": 10,
-  "version_name": "0.5.8",
-  "download_url": "https://github.com/APimenta24/OkPlay-Releases/releases/download/v0.5.8/OkPlay-0.5.8.apk",
-  "sha256": "272052f75bf9e15612c966d339a12372cf7eeab620932b32d35de47c301344f8",
-  "notes": "Nova versão OkPlay disponível."
+  "version_code": 11,
+  "version_name": "0.5.9",
+  "download_url": "https://github.com/APimenta24/OkPlay-Releases/releases/download/v0.5.9/OkPlay-0.5.9.apk",
+  "sha256": "a0d62d1cdeea9eaff8d5c3209b04e9ec2444131c6745b2ca3ffa89e7d352fea6",
+  "source_commit": "1eba74ace5a54c800af27131bf581a836569811d",
+  "notes": "REBORN: câmara baixa, Matchday offline, menus renovados, tutorial inicial e otimizações."
 }
