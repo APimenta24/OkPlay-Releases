@@ -2,10 +2,10 @@
   "schema_version": 1,
   "channel": "stable",
   "published": true,
-  "version_code": 12,
-  "version_name": "0.6.0",
-  "download_url": "https://github.com/APimenta24/OkPlay-Releases/releases/download/v0.6.0/OkPlay-0.6.0.apk",
-  "sha256": "3063698516a379ad00d1f6d35874094c631165d43e7a6e1f8cbc2df1bcb0bd29",
-  "source_commit": "ba50e714c2ab494c299d5bfc28ef862e6dd1d438",
+  "version_code": 13,
+  "version_name": "0.6.1",
+  "download_url": "https://github.com/APimenta24/OkPlay-Releases/releases/download/v0.6.1/OkPlay-0.6.1.apk",
+  "sha256": "38ad1c3557b37fe92eb149ab9b030d047c57ee7d18d6240687ca194f5a79f7e0",
+  "source_commit": "339b72e9e4622f88eee525ba3006f906c754411e",
   "notes": "REBORN: câmara coletiva adaptativa, patinagem de apoio, receção de passe, Matchday renovado e identidade do clube."
 }
